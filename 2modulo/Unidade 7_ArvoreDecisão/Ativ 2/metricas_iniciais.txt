@@ -1,0 +1,35 @@
+ATIVIDADE PRÁTICA 2 — PRIMEIRA ÁRVORE DE DECISÃO
+=======================================================
+
+Registros totais: 72529
+Variáveis originais em X: 18
+Variáveis categóricas: 13
+Variáveis numéricas: 5
+Registros treino: 58023
+Registros teste: 14506
+Proporção classe fatal (base): 0.0718
+Profundidade máxima configurada: 4
+Acurácia: 0.6451
+Acurácia balanceada: 0.6765
+Precisão classe fatal: 0.1329
+Revocação classe fatal: 0.7131
+F1 classe fatal: 0.2240
+AUC ROC: 0.7450
+
+Matriz de confusão (linhas = real; colunas = previsto; ordem 0, 1):
+[[8615 4849]
+ [ 299  743]]
+
+Relatório de classificação:
+               precision    recall  f1-score   support
+
+Não fatal (0)       0.97      0.64      0.77     13464
+    Fatal (1)       0.13      0.71      0.22      1042
+
+     accuracy                           0.65     14506
+    macro avg       0.55      0.68      0.50     14506
+ weighted avg       0.91      0.65      0.73     14506
+
+
+Observação: class_weight='balanced' foi usado para compensar o desbalanceamento das classes.
+O desempenho é inicial e deve ser interpretado considerando a finalidade e o momento de disponibilidade das variáveis.

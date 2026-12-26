@@ -1,0 +1,2 @@
+﻿Registros totais,Variáveis originais em X,Variáveis categóricas,Variáveis numéricas,Registros treino,Registros teste,Proporção classe fatal (base),Profundidade máxima configurada,Acurácia,Acurácia balanceada,Precisão classe fatal,Revocação classe fatal,F1 classe fatal,AUC ROC
+72529,18,13,5,58023,14506,0.07183333563126473,4,0.6451123672962912,0.6764531250178196,0.1328683834048641,0.7130518234165067,0.22399758818209226,0.7450000670017323
