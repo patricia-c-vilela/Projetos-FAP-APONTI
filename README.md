@@ -25,70 +25,179 @@ derivadas do desfecho.
 
 Este módulo aborda desde os conceitos iniciais da metodologia CRISP-DM até a preparação prática de uma base de dados utilizando ferramentas essenciais de mercado (Excel, SQL e Python). Todo o fluxo é guiado pela **Formulação do Problema Binário: `acidente_fatal`**, utilizando a base real de dados da PRF (Polícia Rodoviária Federal) de 2025.
 
+## Unidade 1 — Fundamentos e Planejamento Analítico
+- Compreensão dos conceitos fundamentais de Data Analytics.
+- Estudo das etapas da metodologia CRISP-DM.
+- Definição do problema de negócio e dos objetivos da análise.
+- Formulação do problema analítico relacionado à identificação de acidentes fatais.
+- Planejamento das etapas de exploração, preparação e análise dos dados.
+
+## Unidade 2 — Preparação e Exploração de Dados com Excel
+- Importação e organização da base de dados da PRF.
+- Identificação e análise da estrutura das informações.
+- Verificação de inconsistências, valores ausentes e duplicidades.
+- Exploração inicial dos dados por meio de filtros, classificações e recursos do Excel.
+- Organização das informações para as etapas seguintes do projeto.
+
+## Unidade 3 — Fundamentos de SQL e Consulta aos Dados
+- Introdução aos conceitos fundamentais de bancos de dados e linguagem SQL.
+- Realização de consultas para seleção e exploração dos dados.
+- Utilização de comandos para filtragem, ordenação e agrupamento de informações.
+- Aplicação de funções de agregação para obtenção de indicadores.
+- Utilização do SQL como ferramenta de consulta e análise da base da PRF.
+
+## Unidade 4 — Preparação de Dados com Python e Pandas
+- Introdução à preparação e manipulação de dados com Python.
+- Leitura e exploração da base de dados utilizando a biblioteca Pandas.
+- Tratamento de valores ausentes, inconsistências e tipos de dados.
+- Criação e transformação de variáveis para análise.
+- Definição da variável-alvo `acidente_fatal`, considerando a ocorrência de vítimas fatais.
+- Geração das bases preparadas para as etapas de análise exploratória e modelagem.
+
 ---
+
+# Módulo 2: Análise Exploratória, Indicadores e Modelagem
+
+Este módulo dá continuidade ao projeto, aprofundando a análise dos dados, a construção de indicadores, a visualização das informações e a aplicação de técnicas de aprendizado de máquina.
+
+## Unidade 5 — Indicadores e Análise Exploratória
+- Análise de frequência, rankings e séries temporais.
+- Desenvolvimento e interpretação de indicadores.
+- Elaboração de relatório analítico.
+- Construção de novos KPIs.
+- Geração e documentação das bases analítica e modelável e do dicionário de variáveis.
+
+Pasta: `2modulo/unidade 5_indicadores/`
+
+## Unidade 6 — Power BI
+- Desenvolvimento de dashboard para análise dos acidentes.
+- Construção de medidas DAX.
+- Organização dos indicadores e visualizações.
+
+Arquivo principal: `medidas_dax_PRF.pbix`.
+
+Pasta: `2modulo/Unidade 6_PowerBI/`
+
+## Unidade 7 — Árvore de Decisão
+- Auditoria da base modelável.
+- Treinamento da árvore de decisão.
+- Avaliação do modelo e análise das métricas.
+- Interpretação da matriz de confusão.
+- Análise e interpretação dos resultados.
+- Comparação entre árvore de decisão e análise exploratória.
+
+Pasta: `2modulo/Unidade 7_ArvoreDecisão/`
+
+---
+
+# Módulo 3: Relatório Gerencial
+
+## Unidade 8 — Comunicação dos Resultados
+
+Esta etapa trabalha a transformação dos resultados técnicos em informações compreensíveis para apoiar a tomada de decisão.
+
+Atividades desenvolvidas:
+- Conversão de resultados em mensagens analíticas.
+- Elaboração do sumário comentado do relatório.
+- Tradução das regras da árvore de decisão para linguagem gerencial.
+
+Pasta: `3modulo/Unidade 8_RelatorioGerencial/`
+
+## Unidade 9 — Fechamento e Apresentação
+
+Etapa final dedicada à revisão e consolidação dos resultados do projeto.
+
+Atividades:
+- Inventário dos artefatos produzidos.
+- Auditoria das bases de dados.
+- Revisão das regras da árvore de decisão.
+- Consolidação dos resultados.
+- Preparação da apresentação executiva final.
+
+Pasta: `3modulo/Unidade 9_Fechamentoeapresetação/`
+
+---
+
 ## Estrutura de Pastas e Organização do Projeto
 
-Abaixo está a representação da árvore de diretórios do repositório, mapeando os conteúdos interativos, dados originais, scripts de tratamento e relatórios gerados ao longo das 4 aulas do módulo.
+O repositório está organizado em três módulos, reunindo os materiais de planejamento, preparação, análise, modelagem e comunicação dos resultados.
 
 ```text
-.
-├── README.md                                  # Documentação principal do projeto
+Projetos-FAP-APONTI/
 │
-├── _Modulo_1_Unidade_1/                       # Fundamentos de Data Analytics & CRISP-DM
-│   ├── Aula_1_Analise_de_Dados/               # Conteúdo interativo e slides da aula
-│   ├── Dados_PRF_2025/                         # Repositório de dados originais
-│   │   ├── dados_prf_2025.csv                 # Arquivo bruto de acidentes da PRF
-│   │   └── Dicionario_Dados.txt               # Documentação das variáveis
-│   └── Atividades_Excel/                      # Primeiras explorações de planilhas
+├── README.md
+├── LICENSE
+├── .gitattributes
 │
-├── _Unidade_2_Excel/                          # Importação e Inspeção Inicial
-│   ├── Aula_2_Analise_de_Dados/               # Conteúdo interativo de Excel aplicado
-│   ├── ATIVIDADE_2/                           # Desafios práticos e gabaritos
-│   │   ├── Tabelas_Dinamicas.xlsx             # Análises pivotadas
-│   │   └── Graficos_Exploratorios.xlsx        # Visualizações iniciais de dados
-│   └── ArquivoPDF/                            # Manuais e orientações da atividade
+├── 1modulo/
+│   ├── unidade 1_excel_previa/
+│   ├── unidade 2_excel/
+│   ├── unidade 3_sql/
+│   └── unidade 4_python/
 │
-├── _Unidade_3_SQL_DuckDB_SQLite/              # Consultas Estruturadas & Banco Local
-│   ├── Aula_3_Analise_de_Dados/               # Conteúdo interativo e ambiente SQL
-│   └── scripts_sql/                           # Queries documentadas (.sql)
-│       ├── 01_importacao_e_select.sql         # Leitura do CSV e filtros WHERE
-│       ├── 02_agregacoes_e_indicadores.sql    # Métricas globais com GROUP BY
-│       ├── 03_criacao_alvo_binario.sql        # Regra de negócio CASE WHEN
-│       ├── 04_rankings_analiticos.sql         # Agrupamentos por UF, BR e Município
-│       └── 05_consultas_temporais.sql         # Filtros de data e evolução cronológica
+├── 2modulo/
+│   ├── unidade 5_indicadores/
+│   │   ├── Frequência, ranking e séries.pdf
+│   │   ├── Frequência,_ranking_e_séries.ipynb
+│   │   ├── Relatório analítico_análise exploratória de dados.pdf
+│   │   ├── Slide - Novos KPI's.pdf
+│   │   ├── base_analitica_prf_2025.csv
+│   │   ├── base_modelavel_prf_2025.csv
+│   │   └── dicionario_variaveis.csv
+│   │
+│   ├── Unidade 6_PowerBI/
+│   │   ├── medidas_dax_PRF.pbix
+│   │   ├── Ativ3_unid6_medidas_dax_prf.png
+│   │   ├── ativ_unid6_prf.png
+│   │   └── Planejamento_Estrategico_Geral_PRF_2025.pdf
+│   │
+│   └── Unidade 7_ArvoreDecisão/
+│       ├── Ativ 1/
+│       ├── Ativ 2/
+│       ├── Ativ 3/
+│       ├── Ativ 4/
+│       └── Ativ 5/
 │
-├── _Unidade_4_Python_Pandas/                  # Pipeline de Preparação & Engenharia
-│   ├── Aula_4_Analise_de_Dados/               # Conteúdo interativo e notebooks da aula
-│   ├── notebooks/                             # Jupyter Notebooks organizados por etapa
-│   │   ├── 01_inspecao_e_tipos.ipynb
-│   │   ├── 02_limpeza_e_higienizacao.ipynb
-│   │   ├── 03_feature_engineering.ipynb
-│   │   └── 04_preparacao_e_leakage.ipynb
-│   └── bases_exportadas/                      # Outputs gerados para integração
-│       ├── base_analitica_dashboard.csv
-│       └── base_modelavel.csv
-│
-└── 2modulo/
-    └── unidade_5_indicadores/                 # Indicadores, rankings e séries temporais
-        ├── Frequência_ranking_e_séries.pdf    # Análise de frequência, ranking e séries
-        ├── Frequência_ranking_e_séries.xlsx   # Base/análises em Excel
-        ├── Relatório_analítico_análise_exp...  # Relatório analítico
-        └── Slide_-_Novos_KPI's.pdf             # Apresentação dos novos KPIs
+└── 3modulo/
+    ├── Unidade 8_RelatorioGerencial/
+    │   ├── Ativ 1/
+    │   ├── Ativ 2/
+    │   └── Ativ 3/
+    │
+    └── Unidade 9_Fechamento_e_Apresentacao/
+        ├── Inventário do Projeto_PRF.pdf
+        ├── Auditoria das Bases_PRF.pdf
+        ├── Revisão das Regras_PRF.pdf
+        └── ApresentaçãoFinal_PRF.pptx
 ```
+
+*Observação: a estrutura apresenta as pastas e os principais arquivos identificados no repositório. Os conteúdos internos das atividades foram organizados em suas respectivas pastas.*
 
 ---
 
 ### Guia de Navegação Rápida
 
-*   **Para validar as regras de negócio do problema binário:** Acesse a pasta `🗄️_Unidade_3_SQL_DuckDB_SQLite/scripts_sql/` e consulte o arquivo de criação do alvo.
-*   **Para reproduzir o pipeline de limpeza de dados:** Execute sequencialmente os notebooks contidos na pasta `🐍_Unidade_4_Python_Pandas/notebooks/`.
-*   **Para conectar ferramentas de BI:** Os dados finais tratados estão disponíveis em `bases_exportadas/`.
-## Resumo do Módulo
+- **Planejamento e fundamentos:** acesse `1modulo/`.
+- **Exploração e preparação em Excel:** acesse as Unidades 1 e 2 do primeiro módulo.
+- **Consultas e análises SQL:** acesse `1modulo/unidade 3_sql/`.
+- **Preparação dos dados em Python:** acesse `1modulo/unidade 4_python/`.
+- **Indicadores, bases e análise exploratória:** acesse `2modulo/unidade 5_indicadores/`.
+- **Dashboard e medidas DAX:** acesse `2modulo/Unidade 6_PowerBI/`.
+- **Árvore de decisão e avaliação do modelo:** acesse `2modulo/Unidade 7_ArvoreDecisão/`.
+- **Relatório gerencial:** acesse `3modulo/Unidade 8_RelatorioGerencial/`.
 
-| Unidade | Ferramenta Principal | Foco Prático |
-| :--- | :--- | :--- |
-| **Unidade 1** | Conceitual & Negócio | Formulação do problema binário (`acidente_fatal`) usando CRISP-DM. |
-| **Unidade 2** | Microsoft Excel | Importação de arquivos CSV, inspeção visual, tabelas dinâmicas e gráficos. |
-| **Unidade 3** | SQL (DuckDB / SQLite) | Consultas analíticas, agregações, filtros temporais e criação da variável alvo. |
-| **Unidade 4** | Python (`pandas`) | Limpeza de dados, engajamento de features e prevenção de *Data Leakage*. |
-| **Unidade 5** | Indicadores & Análise | Análise de frequência, rankings, séries temporais e criação de novos KPIs. |
+---
+
+## Resumo dos Módulos
+
+| Módulo | Unidade | Ferramenta / Tema | Foco Prático |
+|---|---|---|---|
+| 1 | 1 | Fundamentos e CRISP-DM | Formulação do problema analítico |
+| 1 | 2 | Excel | Inspeção, tabelas dinâmicas e gráficos |
+| 1 | 3 | SQL | Consultas, agregações e indicadores |
+| 1 | 4 | Python / Pandas | Limpeza, preparação e prevenção de Data Leakage |
+| 2 | 5 | Indicadores e EDA | Frequências, rankings, séries temporais e KPIs |
+| 2 | 6 | Power BI | Dashboard e medidas DAX |
+| 2 | 7 | Árvore de Decisão | Treinamento, avaliação e interpretação do modelo |
+| 3 | 8 | Relatório Gerencial | Comunicação dos resultados em linguagem gerencial |
+| 3 | 9 | Fechamento e Apresentação | Inventário, auditoria, revisão e apresentação executiva |
